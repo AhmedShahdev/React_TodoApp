@@ -1,0 +1,49 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.todo-box{
+  background-color: white;
+  min-height: 5vh;
+  min-width: 50vh;
+}
+
+.todo-box ul{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.todo-box li{
+  border: 2px solid black;
+  color: black;
+  margin: 20px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.todo-box p{
+  margin: 3%;
+}
+
+.todo-generator{
+ background-color: white;
+ height: 3.5rem;
+ min-width: 50vh;
+ display: flex;
+ margin-top: 5%;
+ justify-content: center;
+ align-items: center;
+ align-content: center;
+}
+
+.todo-generator input{  
+  font-size: 1rem;
+  margin: 0px 5px;
+}
