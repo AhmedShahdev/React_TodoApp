@@ -1,12 +1,45 @@
-# React + Vite
+# To-Do Application 📝
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a simple and functional To-Do application built using React and JavaScript. With this application, you can add and delete your daily tasks to stay organized.
 
-Currently, two official plugins are available:
+## Features ✨
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **Add a new task:** Write your task in the input field and click the "Add Todo" button to add it to the list.
+* **Delete a task:** Each task has a "Delete" button, which you can click to remove the task from the list.
+* **Simple user interface:** The application has a clean and easy-to-use design.
 
-## Expanding the ESLint configuration
+## Technologies 💻
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **React:** The front end of the application is built with React.
+* **JavaScript:** The application's functionality is written in JavaScript.
+* **CSS:** CSS is used for styling the application.
+
+## How to Use 🚀
+
+This is a front-end only application, so you do not need a back end to run it.
+
+1.  First, clone this repository.
+
+    ```bash
+    git clone [repository-url]
+    ```
+
+2.  Navigate to the project directory.
+
+    ```bash
+    cd [project-folder-name]
+    ```
+
+3.  Install the necessary packages.
+
+    ```bash
+    npm install
+    ```
+
+4.  Run the project on a local server.
+
+    ```bash
+    npm run dev
+    ```
+
+This command will open the application in your browser, where you can start using it.
